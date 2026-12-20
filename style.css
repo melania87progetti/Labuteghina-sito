@@ -4990,3 +4990,13 @@ body.natale .galleria-natale {
 .intro-catering .hero-content:has(a[href="menu-natale.html"]) {
     display: none !important;
 }
+
+/* NASCONDE TEMPORANEAMENTE IL RIQUADRO IDEE REGALO */
+body.natale .hero-regali {
+    display: none !important;
+}
+
+/* NASCONDE TEMPORANEAMENTE CALENDARIO AVVENTO */
+body.natale .hero-calendario {
+    display: none !important;
+}
