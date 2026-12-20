@@ -27,6 +27,224 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="responsive.css">
 
+<style>
+/* ==========================================
+   LA BUTEGHINA
+   MENU CAPODANNO - STILE ORIENTALE
+   CSS ESCLUSIVO DELLA PAGINA
+========================================== */
+
+body.capodanno {
+    background: #fff8f2;
+}
+
+/* CONTENITORE PRINCIPALE */
+
+body.capodanno .pagina-menu-capodanno {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* HERO PRINCIPALE */
+
+body.capodanno .hero-menu-capodanno {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+body.capodanno .hero-menu-capodanno img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+/* SEZIONE LOCANDINE */
+
+body.capodanno .locandine-menu-capodanno {
+    width: 100%;
+    padding: 45px 20px;
+    background: #fff8f2;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+body.capodanno .locandine-menu-capodanno .container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* TITOLI */
+
+body.capodanno .locandine-menu-capodanno h2 {
+    color: #8e1830;
+    font-size: 32px;
+    margin: 0 0 15px;
+    font-weight: 700;
+}
+
+/* TESTI */
+
+body.capodanno .locandine-menu-capodanno p {
+    color: #57302c;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* GRIGLIA LOCANDINE */
+
+body.capodanno .locandine-menu-capodanno-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+    justify-content: center;
+}
+
+/* RIQUADRI LOCANDINE */
+
+body.capodanno figure.locandina-menu-capodanno {
+    margin: 0;
+    padding: 10px;
+    background: #ffffff;
+    border: 2px solid #e8c47b;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(90, 30, 20, 0.13);
+    overflow: hidden;
+}
+
+body.capodanno .locandina-menu-capodanno img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* SEZIONE PRENOTAZIONI */
+
+body.capodanno .prenota-menu-natale {
+    padding: 45px 20px;
+    background: linear-gradient(135deg, #7d1025, #b52c35);
+    box-sizing: border-box;
+}
+
+body.capodanno .box-prenota-menu-capodanno {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 25px;
+    background: #fff8e9;
+    border: 3px solid #e5bf72;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.18);
+    box-sizing: border-box;
+}
+
+/* TITOLO PRENOTAZIONI */
+
+body.capodanno .box-prenota-menu-capodanno h2 {
+    color: #8e1830;
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+/* TESTO PRENOTAZIONI */
+
+body.capodanno .box-prenota-menu-capodanno p {
+    color: #50302b;
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+/* PULSANTI */
+
+body.capodanno .pulsanti-menu-natale {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+body.capodanno .pulsanti-menu-natale .btn-hero {
+    display: inline-block;
+    padding: 15px 28px;
+    border-radius: 30px;
+    background: #971b30;
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+body.capodanno .pulsanti-menu-natale .btn-hero:hover {
+    background: #c18b36;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   VERSIONE CELLULARE
+========================================== */
+
+@media (max-width: 768px) {
+
+    body.capodanno .hero-menu-capodanno img {
+        width: 100%;
+        height: auto;
+    }
+
+    body.capodanno .locandine-menu-capodanno {
+        padding: 30px 12px;
+    }
+
+    body.capodanno .locandine-menu-capodanno h2 {
+        font-size: 25px;
+    }
+
+    body.capodanno .locandine-menu-capodanno p {
+        font-size: 15px;
+    }
+
+    body.capodanno .locandine-menu-capodanno-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    body.capodanno figure.locandina-menu-capodanno {
+        padding: 7px;
+    }
+
+    body.capodanno .box-prenota-menu-capodanno {
+        padding: 25px 15px;
+    }
+
+    body.capodanno .box-prenota-menu-capodanno h2 {
+        font-size: 23px;
+    }
+
+    body.capodanno .box-prenota-menu-capodanno p {
+        font-size: 15px;
+    }
+
+    body.capodanno .pulsanti-menu-natale {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    body.capodanno .pulsanti-menu-natale .btn-hero {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+</style>
+
 </head>
 
 <body class="capodanno">
